@@ -1,2 +1,3 @@
-# FoxyCraft-Releases
-FoxyCraft Launcher APK downloads — official site: https://foxycraft.us.ci
+# FoxyCraft Releases
+
+APK downloads for FoxyCraft Launcher. Official website: https://foxycraft.us.ci
