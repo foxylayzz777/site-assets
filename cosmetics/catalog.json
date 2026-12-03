@@ -1541,28 +1541,6 @@
    "md5": "f5e05ab64306ca9c81d6841321437005"
   },
   {
-   "id": "arctic_aurora_bow",
-   "name": "Aurora Bow",
-   "category": "back",
-   "builtin": 0,
-   "animated": 0,
-   "frames": 0,
-   "fps": 0,
-   "size": 1096,
-   "md5": "368e0cedab26ca5fb83d1a3da68080c6"
-  },
-  {
-   "id": "arctic_twin_katanas",
-   "name": "Twin Katanas",
-   "category": "back",
-   "builtin": 0,
-   "animated": 0,
-   "frames": 0,
-   "fps": 0,
-   "size": 5730,
-   "md5": "da3c8d162518ffe398ae825f30772686"
-  },
-  {
    "id": "arctic_radiant_halo",
    "name": "Radiant Halo",
    "category": "head",
