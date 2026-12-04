@@ -1781,6 +1781,17 @@
    "fps": 0,
    "size": 93181,
    "md5": "5e79f38ca0739dec1fd7b857b3db1a38"
+  },
+  {
+   "id": "cosmetica_chihuahua_dog",
+   "name": "Chihuahua Dog",
+   "category": "shoulders",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 4239,
+   "md5": "413997f147245b00d444e5acd1d1d5c7"
   }
  ]
 }
