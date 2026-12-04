@@ -1561,6 +1561,39 @@
    "fps": 0,
    "size": 1592,
    "md5": "908ad9c3aadfc6d1b3144c8bfb3fd1dd"
+  },
+  {
+   "id": "arctic_helios_wings",
+   "name": "Helios Wings",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 497756,
+   "md5": "8f669ba9d41819d641ab45d15765e861"
+  },
+  {
+   "id": "arctic_glacier_heron_wings",
+   "name": "Glacier Heron Wings",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 482362,
+   "md5": "4cdf3b936314baf7802b5d6dfb2795d6"
+  },
+  {
+   "id": "arctic_fox_festival_mask",
+   "name": "Fox Festival Mask",
+   "category": "face",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 35557,
+   "md5": "c2e5ad64a3ab006a904ff3598eae873b"
   }
  ]
 }
