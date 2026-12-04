@@ -1594,6 +1594,193 @@
    "fps": 0,
    "size": 35557,
    "md5": "c2e5ad64a3ab006a904ff3598eae873b"
+  },
+  {
+   "id": "arctic_arc_gauntlets",
+   "name": "Arc Gauntlets",
+   "category": "shoulders",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 108493,
+   "md5": "c5be477fb565c9b231ea542d47747b3f"
+  },
+  {
+   "id": "arctic_aetherglass_wings",
+   "name": "Aetherglass Wings",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 415122,
+   "md5": "7de7e4296d75991a4bd1d3fd99e7bc85"
+  },
+  {
+   "id": "arctic_starlace_moth_wings",
+   "name": "Starlace Moth Wings",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 299055,
+   "md5": "6185f7d0069a267ed53b5f61d804aa87"
+  },
+  {
+   "id": "arctic_tidebreaker_fins",
+   "name": "Tidebreaker Fins",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 449216,
+   "md5": "14c3ed305f8fa0e8a486596adb7b94a9"
+  },
+  {
+   "id": "arctic_verdant_crown_wings",
+   "name": "Verdant Crown Wings",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 450271,
+   "md5": "44de3b123d81193dbca56f68868b248a"
+  },
+  {
+   "id": "arctic_glacier_heron_wings_articulated",
+   "name": "Glacier Heron Wings (Articulated)",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 421194,
+   "md5": "713072e759f043796a5c0c1891a2d9f1"
+  },
+  {
+   "id": "arctic_moonwell_pack",
+   "name": "Moonwell Pack",
+   "category": "back",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 142708,
+   "md5": "192a825e2431f5ab16cc49418d674fed"
+  },
+  {
+   "id": "arctic_starwell_lantern",
+   "name": "Starwell Lantern",
+   "category": "back",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 105808,
+   "md5": "d28a7288289b278ae285649e92fef7b9"
+  },
+  {
+   "id": "arctic_solar_comet_tail",
+   "name": "Solar Comet Tail",
+   "category": "back",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 64516,
+   "md5": "b8a71bbf0ac96df439ff450a88901610"
+  },
+  {
+   "id": "arctic_amethyst_spire_crown",
+   "name": "Amethyst Spire Crown",
+   "category": "head",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 62989,
+   "md5": "d99133eca8733738c33589d335eb6b07"
+  },
+  {
+   "id": "arctic_prism_orbit",
+   "name": "Prism Orbit",
+   "category": "head",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 31461,
+   "md5": "aebd0f0524f4ba3ffbc9d602781e22cb"
+  },
+  {
+   "id": "arctic_opaline_antlers",
+   "name": "Opaline Antlers",
+   "category": "head",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 60916,
+   "md5": "919a04bef75b69d68788a62ed4f93af5"
+  },
+  {
+   "id": "arctic_celestial_mantle",
+   "name": "Celestial Mantle",
+   "category": "shoulders",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 200008,
+   "md5": "97d20c6f0d7a3c6935f5230849efe2be"
+  },
+  {
+   "id": "arctic_brass_quiver",
+   "name": "Brass Quiver",
+   "category": "back",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 129769,
+   "md5": "9995f2034d2c44f7e59f97f5b3ececce"
+  },
+  {
+   "id": "arctic_prism_bracers",
+   "name": "Prism Bracers",
+   "category": "shoulders",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 32125,
+   "md5": "6505e9037548692928af81b2e3e1282a"
+  },
+  {
+   "id": "arctic_alchemist_bandolier",
+   "name": "Alchemist Bandolier",
+   "category": "shoulders",
+   "builtin": 0,
+   "animated": 0,
+   "frames": 0,
+   "fps": 0,
+   "size": 45510,
+   "md5": "7b337253e2c9d9b3a6ea1de856dca02c"
+  },
+  {
+   "id": "arctic_ember_hatchling",
+   "name": "Ember Hatchling",
+   "category": "shoulders",
+   "builtin": 0,
+   "animated": 1,
+   "frames": 0,
+   "fps": 0,
+   "size": 93181,
+   "md5": "5e79f38ca0739dec1fd7b857b3db1a38"
   }
  ]
 }
