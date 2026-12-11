@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "base_url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers",
+  "wallpapers": [
+    {
+      "id": 1,
+      "filename": "wallpaper-1.mp4",
+      "size": 35222371,
+      "sha256": "33ee685a4450c527736ffe139376ae120fdde0c84efa6ec503a299f2d24d9ae1",
+      "duration": 27.933605,
+      "preview": "preview-1.webp",
+      "url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/wallpaper-1.mp4",
+      "preview_url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/preview-1.webp"
+    },
+    {
+      "id": 2,
+      "filename": "wallpaper-2.mp4",
+      "size": 49546670,
+      "sha256": "4c7f7d4c296d824c396053783370d0e8e52e8e6fec7b54990eb848c484d0bbe3",
+      "duration": 38.916644,
+      "preview": "preview-2.webp",
+      "url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/wallpaper-2.mp4",
+      "preview_url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/preview-2.webp"
+    },
+    {
+      "id": 3,
+      "filename": "wallpaper-3.mp4",
+      "size": 36436278,
+      "sha256": "f993186d80aa0982d4174a03bba4de9c35785534bbafb7b6090c5574c228774a",
+      "duration": 10.634739,
+      "preview": "preview-3.webp",
+      "url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/wallpaper-3.mp4",
+      "preview_url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/preview-3.webp"
+    },
+    {
+      "id": 4,
+      "filename": "wallpaper-4.mp4",
+      "size": 19774590,
+      "sha256": "bae43e4beb26e81c6ac37a3878037464c66112fb11bcc694229964a2fd46a8e2",
+      "duration": 15.766349,
+      "preview": "preview-4.webp",
+      "url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/wallpaper-4.mp4",
+      "preview_url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/preview-4.webp"
+    },
+    {
+      "id": 5,
+      "filename": "wallpaper-5.mp4",
+      "size": 46873027,
+      "sha256": "13810b635c0312d717675cce962d7865d04e6b714256f53bcc20c8ae5b058a29",
+      "duration": 36.850068,
+      "preview": "preview-5.webp",
+      "url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/wallpaper-5.mp4",
+      "preview_url": "https://raw.githubusercontent.com/foxylayzz777/site-assets/main/skynet-wallpapers/preview-5.webp"
+    }
+  ]
+}
